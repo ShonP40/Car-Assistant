@@ -77,7 +77,7 @@ packages:
       - ESPHome/Core.yaml            # Core ESPHome config
       - ESPHome/Debug.yaml           # Debug sensors
       - ESPHome/WiFi.yaml            # WiFi hotspot
-      # - ESPHome/Internet.yaml      # Internet access for the WiFi hotspot (Incompatible with WireGuard!)
+      # - ESPHome/Internet.yaml      # Internet access for the WiFi hotspot
       - ESPHome/WebServer.yaml       # Web Server
       - ESPHome/Modem.yaml           # Modem config
       - ESPHome/Battery.yaml         # Battery monitoring
