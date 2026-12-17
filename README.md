@@ -33,7 +33,7 @@ You can order this project from PCBWay at a $5 discount by using my [referal lin
 - Broadcast a WiFi hotspot with internet access
 
 ## Software Requirements
-- ESPHome 2026.11.2 or later
+- ESPHome 2026.12.0 or later
 - Home Assistant server
 - WireGuard VPN server or an MQTT broker
 - USB <-> Serial driver ([`macOS`](https://github.com/Xinyuan-LilyGO/CH9102_Mac_Driver) | [`Linux`](https://github.com/gorgiaxx/CH34x-Driver-Linux) | [`Windows`](https://github.com/Xinyuan-LilyGO/CH9102_Driver))
@@ -109,5 +109,4 @@ Import the restart on GPS failure blueprint into Home Assistant to automatically
 [![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FShonP40%2FCar-Assistant%2Fblob%2Fmaster%2Frestart_on_gps_fail.yaml)
 
 ## External Components
-- [Zigwik-cloud](https://github.com/Zigwik-cloud/piotech) - ESPHome NullUART implementation
 - [n-serrette](https://github.com/n-serrette/esphome_sd_card) - ESPHome SDCard implementation

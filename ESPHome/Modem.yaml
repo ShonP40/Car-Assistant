@@ -9,14 +9,6 @@
 ##### - For normal system use, modifications to this file are NOT required.                    #####
 ####################################################################################################
 
-external_components:
-  - source:
-      type: git
-      url: https://github.com/Zigwik-cloud/piotech.git
-      ref: 45c16921523ffd0a58dc8b2be7af94f405938de9
-    components: [ nulluart ]
-    refresh: 10min
-
 http_request:
 
 modem:
@@ -79,6 +71,10 @@ script:
       - delay: 15s
       - logger.log: modem POWEROFF done
 
+virtual_uart:
+  - id: modem_gps_uart
+    baud_rate: 115200
+
 text_sensor:
   - platform: modem
     network_type:
@@ -93,7 +89,7 @@ text_sensor:
         - lambda: |-
             if (x.find("$GPGGA") != std::string::npos || x.find("$GPRMC") != std::string::npos) {
               ESP_LOGI("NMEA", "got NMEA sentence: %s", x.c_str());
-              id(nulluart_id)->write_array((const uint8_t*)x.c_str(), x.length());
+              id(modem_gps_uart)->inject((const uint8_t*)x.c_str(), x.length());
               id(gps_id)->update();
               return {};
             }
@@ -109,13 +105,8 @@ text_sensor:
     entity_category: "diagnostic"
     icon: mdi:wan
 
-nulluart:
- id: nulluart_id
- on_update: 
-  - component.update: gps_id
-
 gps:
-  uart_id: nulluart_id
+  uart_id: modem_gps_uart
   id: gps_id
   latitude:
     name: "${friendly_name} Latitude"
