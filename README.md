@@ -17,7 +17,6 @@ You can order this project from PCBWay at a $5 discount by using my [referal lin
 - Cellular connectivity
 - Automatically update the ESP32's clock
 - WireGuard VPN connection
-- SD card support through a web server
 - Broadcast a Bluetooth iBeacon (to detect which phones are in the car, by using the `iBeacon Scanner` sensor in the Home Assistant app)
 - Act as a Bluetooth Proxy for Home Assistant (to connect to BLE devices in your car)
 - Report battery status (percentage, voltage, USB charging, solar charging & discharging)
@@ -48,7 +47,6 @@ You can order this project from PCBWay at a $5 discount by using my [referal lin
 - TSL2561 sensor (optional)
 - PIR sensor (like the AM312) thats pulled low by default (optional)
 - LD2410S mmWave radar (optional)
-- Micro SD Card formatted as FAT32 (optional)
 
 ## Connectors
 - I2C1 - GPIO 21 (SDA) & 22 (SCL)
@@ -107,6 +105,3 @@ Create a new [template device tracker](https://www.home-assistant.io/integration
 Import the restart on GPS failure blueprint into Home Assistant to automatically restart your Car Assistant's modem & ESP32 if GPS fails and does not recover
 
 [![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FShonP40%2FCar-Assistant%2Fblob%2Fmaster%2Frestart_on_gps_fail.yaml)
-
-## External Components
-- [n-serrette](https://github.com/n-serrette/esphome_sd_card) - ESPHome SDCard implementation

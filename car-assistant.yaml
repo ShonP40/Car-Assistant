@@ -62,12 +62,6 @@ substitutions:
   # BLE:
   ble_ibeacon_uuid: "12345678-1234-1234-1234-1234567890ab"          # iBeacon UUID
 
-  # SDCard:
-  sdcard_clk_pin: "GPIO14"                                          # SDCard CLK pin
-  sdcard_cmd_pin: "GPIO15"                                          # SDCard CMD pin
-  sdcard_data0_pin: "GPIO2"                                         # SDCard DATA0 pin
-  sdcard_data3_pin: "GPIO13"                                        # SDCard DATA3 pin
-
   # Debug:
   debug_status_led_pin: "GPIO12"                                    # Status LED pin
   debug_status_led_inverted: false                                  # Status LED pin inverted (true/false)
@@ -87,7 +81,6 @@ packages:
       - ESPHome/WebServer.yaml       # Web Server
       - ESPHome/Modem.yaml           # Modem config
       - ESPHome/Battery.yaml         # Battery monitoring
-      # - ESPHome/SDCard.yaml        # SDCard & web file server
       - ESPHome/WireGuard.yaml       # WireGuard
       - ESPHome/BLE.yaml             # BLE Proxy
       - ESPHome/iBeacon.yaml         # BLE iBeacon
